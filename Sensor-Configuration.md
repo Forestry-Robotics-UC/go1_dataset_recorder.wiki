@@ -1,5 +1,3 @@
-# Sensor Configuration
-
 There are two Ethernet connection that needs setup.    
 The **Bpearl LIDAR** needs a network profile to be able to communicate with the host. For this create a Ethernet profile with the **IPv4 Method** set to **Manual** and the addresses:
 
