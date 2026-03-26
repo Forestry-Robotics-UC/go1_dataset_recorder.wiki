@@ -7,7 +7,7 @@ Before the recorders start it will ask the user to insert a name for the rosbag,
 
 <img width="674" height="553" alt="go1_docker_setup" src="https://github.com/user-attachments/assets/c4e498dc-ee11-4a60-9dab-706f4a14d9cc" />
   
-The recorder being used is the `hector_recorder` [https://github.com/tu-darmstadt-ros-pkg/hector\_recorder](https://github.com/tu-darmstadt-ros-pkg/hector_recorder). 
+The recorder being used is the [hector_recorder]( https://github.com/tu-darmstadt-ros-pkg/hector\_recorder](https://github.com/tu-darmstadt-ros-pkg/hector_recorder ).
 
 The recorder identifies on the top the duration, size and files of the mcap bagfiles generated. In our case the bags are being splitted into 5GB files.   
 The Topics beings recorded are being displayed in 3 different colors:
