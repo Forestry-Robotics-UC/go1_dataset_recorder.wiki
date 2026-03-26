@@ -2,4 +2,4 @@ Now that the rosbag were created we need to process them because the **Bpearl LI
   
 → GITHUB: https://github.com/RoboSense-LiDAR/rslidar\_sdk.git  
  
-Before running the package, change in the `config.yaml` file the `msg\_source` parameter to `2` . The Default is `msg\_source:1`
+Before running the package, change in the `config.yaml` file the `msg_source` parameter to `2` . The Default is `msg_source:1`
