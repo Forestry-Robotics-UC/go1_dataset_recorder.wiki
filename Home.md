@@ -19,7 +19,7 @@ The recording system incorporates various sensors to capture data from the envir
 **Jetson AGX Orin Developer Kit:** The computer where all sensors are integrated as separate ROS2 node containers that publish data to a shared ROS2 network.
 
 ### Time Synchronization
-A Raspberry Pi Pico acts as a time synchronization hub for the Xsens IMU, Intel Realsense camera, and Jetson LiDAR. This ensures that data from these three sensors shares a common, synchronized time reference, which is critical for accurate sensor fusion and data analysis. The RPi Pico communicates timing information to each sensor via dedicated connections.
+A Raspberry Pi Pico acts as a time synchronization hub for the Xsens IMU, Intel Realsense camera, and Bpearl LiDAR. This ensures that data from these three sensors shares a common, synchronized time reference, which is critical for accurate sensor fusion and data analysis. The RPi Pico communicates timing information to each sensor via dedicated connections.
 
 ## Step-by-Step Guide: Powering Up and Controlling the GO1
 
