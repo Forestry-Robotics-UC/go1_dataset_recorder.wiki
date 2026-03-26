@@ -41,8 +41,6 @@ To connect the battery to the GO1, position it on the left side of the robot. Li
 
 After connecting the battery, click the battery button once to check the charge level. Press the button to power on the battery. This will activate all sensors and the Jetson module. Following a brief boot sequence, the robot will automatically stand up.
 
----
-
 ### 4. Controller Setup
 
 To power on the controller, click the button indicated below. A single click displays the battery percentage, and a second press powers on the controller.
