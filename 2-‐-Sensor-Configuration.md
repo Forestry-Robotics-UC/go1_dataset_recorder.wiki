@@ -107,7 +107,7 @@ The RM3100 magnetometer configuration file is located at `sensor_configurations/
 You can also customize topic names and enable or disable specific publishers.   
 <img width="326" height="260" alt="rm3100_config_2" src="https://github.com/user-attachments/assets/d7611648-01b8-47e7-8c0c-8741f99da304" />
 
-Xsens   
+### Xsens   
 The Xsens IMU configuration file is located at `sensor_configs/xsens/xsens_driver.launch.xml`. Key parameters include:   
 - `usb_port`: The USB port where the Xsens device is connected (default: `/dev/ttyUSB0`). If multiple USB devices are connected, the number may change.   
 - `baud_rate`: Must match the baud rate configured in the Xsens application.   
